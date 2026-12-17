@@ -1,2 +1,5 @@
-# codeaibc-mubashir418555-mobi-ai-chat
-MOBI AI CHAT by Munashir Sanjrani
+# MOBI AI CHAT
+
+Built by **Munashir Sanjrani** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/mubashir418555/mobi-ai-chat/

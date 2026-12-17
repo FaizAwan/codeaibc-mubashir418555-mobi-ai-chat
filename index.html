@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobi AI Chat</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <script defer src="./js/app.js"></script>
+</head>
+<body>
+    <!-- Header with theme toggle -->
+    <header class="app-header">
+        <h1 class="logo">Mobi AI Chat</h1>
+        <button id="theme-toggle" aria-label="Toggle dark/light mode" class="icon-btn">
+            <svg id="theme-icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+                <path d="M12 3a1 1 0 0 1 1 1v2a1 1 0 1 1-2 0V4a1 1 0 0 1 1-1zm5.657 2.343a1 1 0 0 1 1.414 0l1.414 1.414a1 1 0 0 1-1.414 1.414L18.07 6.757a1 1 0 0 1 0-1.414zM21 11a1 1 0 0 1 1 1v2a1 1 0 1 1-2 0v-2a1 1 0 0 1 1-1zm-3.343 6.657a1 1 0 0 1 0 1.414l-1.414 1.414a1 1 0 1 1-1.414-1.414l1.414-1.414a1 1 0 0 1 1.414 0zM12 17a1 1 0 0 1 1 1v2a1 1 0 1 1-2 0v-2a1 1 0 0 1 1-1zm-5.657-2.343a1 1 0 0 1 0 1.414L4.93 17.485a1 1 0 1 1-1.414-1.414l1.414-1.414a1 1 0 0 1 1.414 0zM3 11a1 1 0 0 1 1 1v2a1 1 0 1 1-2 0v-2a1 1 0 0 1 1-1zm3.343-6.657a1 1 0 0 1 1.414 0L9.07 5.757a1 1 0 1 1-1.414 1.414L4.93 5.757a1 1 0 0 1 0-1.414z"></path>
+            </svg>
+        </button>
+    </header>
+
+    <main class="app-main">
+        <!-- Sidebar -->
+        <aside class="sidebar" aria-label="Chat history">
+            <div class="sidebar-top">
+                <button id="new-chat-btn" class="btn-primary">New Chat</button>
+                <input type="search" id="search-chats" placeholder="Search chats" aria-label="Search chats">
+            </div>
+            <ul id="chat-list" class="chat-list" role="list"></ul>
+        </aside>
+
+        <!-- Chat view -->
+        <section class="chat-section" aria-label="Chat window">
+            <div id="chat-header" class="chat-header">
+                <h2 id="chat-title">New Chat</h2>
+                <button id="settings-btn" aria-label="Settings" class="icon-btn">&#9881;</button>
+            </div>
+
+            <div id="messages" class="messages" role="log" aria-live="polite"></div>
+
+            <!-- Suggested prompts (shown when no messages) -->
+            <div id="suggested-prompts" class="suggested-prompts" hidden>
+                <button class="prompt-btn">Write a story</button>
+                <button class="prompt-btn">Solve my homework</button>
+                <button class="prompt-btn">YouTube title ideas</button>
+                <button class="prompt-btn">Tell me a joke</button>
+            </div>
+
+            <div class="input-bar">
+                <button id="attach-btn" aria-label="Attach image" class="icon-btn">&#128206;</button>
+                <input type="file" id="image-input" accept="image/*" style="display:none;">
+                <button id="voice-btn" aria-label="Voice input" class="icon-btn">&#127908;</button>
+                <textarea id="message-input" rows="1" placeholder="Type a message…" aria-label="Message input"></textarea>
+                <button id="send-btn" class="btn-primary" aria-label="Send message">&#10148;</button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="app-footer">
+        <p>Created by Muhammad Mubashir Ameen Sanjrani Baloch</p>
+    </footer>
+</body>
+</html>
